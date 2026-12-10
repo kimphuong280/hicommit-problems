@@ -1,7 +1,8 @@
 #include <stdio.h>
 int main() {
-  double d, t;
-  scanf("%lf%lf",&d ,&t);
+  double d;
+  int t;
+  scanf("%lf", &d);
   if(d<=1)
   {
     t=d*15000;
@@ -14,6 +15,6 @@ int main() {
   {
     t=15000 + 4*13000 + (d-5)*11000;
   }
-  printf("%lf",t);
+  printf("%d",t);
   return 0;
 }
