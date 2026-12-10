@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  float w, h, BMI;
+  double w, h, BMI;
   scanf("%f",&BMI);
   BMI = w/((h/100)*(h/100));
   if(BMI < 18.5)
