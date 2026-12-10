@@ -1,9 +1,8 @@
 #include <stdio.h>
-
 int main() {
   double w, h, BMI;
   scanf("%f",&BMI);
-  BMI = w/((h/100)*(h/100));
+  BMI = w/((h/100.0)*(h/100.0));
   if(BMI < 18.5)
   {
     printf("UNDERWEIGHT\n");
