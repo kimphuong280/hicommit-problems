@@ -7,10 +7,10 @@ int main() {
   int d=2536;
   int e=2834;
   int f=2927;
-  int k=240;
+  int k;
   long long t;
   scanf("%d",&k);
- if (0<=k<=50 )
+ if (k<=50 )
   {
     t=k*a;
   }
@@ -34,6 +34,6 @@ int main() {
   {
      t=k*a + (k-50)*b + (k-100)*c + (k-150)*d + (k-200)*e + (k-250)*f;
   }
-  printf("%lld",&t);
+  printf("%lld",t);
   return 0;
 }
