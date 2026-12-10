@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main() {
   double d, t;
-  scanf("%lf%lf",&d ,&t)
+  scanf("%lf%lf",&d ,&t);
   if(d<=1)
   {
     t=d*15000;
