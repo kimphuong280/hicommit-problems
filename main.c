@@ -10,7 +10,7 @@ int main() {
   int k=240;
   long long t;
   
- if (0<=k<=50 , t1=0)
+ if (0<=k<=50 )
   {
     t=k*a;
    scanf("%lld",&t);
@@ -34,7 +34,7 @@ int main() {
      t=k*a + (k-50)*b + (k-100)*c + (k-150)*d + (k-200)*e;
      scanf("%lld",&t);
   }
-  else (k>400)
+  else 
   {
      t=k*a + (k-50)*b + (k-100)*c + (k-150)*d + (k-200)*e + (k-250)*f;
      scanf("%lld",&t);
