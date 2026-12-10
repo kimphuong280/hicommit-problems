@@ -14,19 +14,19 @@ int main() {
   {
     t=k*a;
   }
-  else if(51<=k<=100)
+  else if(k<=100)
   {
      t=k*a + (k-50)*b;
   }
-  else if(101<=k<=200)
+  else if(k<=200)
   {
       t=k*a + (k-50)*b + (k-100)*c;
   }
-  else if(201<=k<=300)
+  else if(k<=300)
   {
       t=k*a + (k-50)*b + (k-100)*c + (k-150)*d;
   }
-  else if(301<=k<=400)
+  else if(k<=400)
   {
      t=k*a + (k-50)*b + (k-100)*c + (k-150)*d + (k-200)*e;
   }
