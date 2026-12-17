@@ -3,13 +3,13 @@ int main() {
   float gpa, min;
   int abs;
   scanf("%d%f%f",&abs, &min ,&gpa);
-  if (abs>3)
-  {
-    printf("FAIL_ATTENDANCE");
-  }
-  else if(min<4.0)
+  if (min<4.0)
   {
     printf("FAIL_SUBJECT");
+  }
+  else if(abs>3)
+  {
+    printf("FAIL_ATTENDANCE");
   }
   else if(gpa >= 8.0 && min >= 7.0)
   {
