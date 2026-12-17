@@ -24,7 +24,7 @@ int main() {
     if(d>=1 && d<=31)
     {printf("VALID");}
     else
-    {printf("INVALID")}
+    {printf("INVALID");}
   }
   return 0;
 }
