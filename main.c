@@ -6,11 +6,11 @@ int main() {
   {
     printf("A\n");
   }
-  else if(dtb<9.0)
+  else if(8.0<=dtb<=8.9)
   {
     printf("B+\n");
   }
-  else if(dtb<8.0)
+  else if(7.0<=dtb<=7.9)
   {
     printf("B\n");
   }
