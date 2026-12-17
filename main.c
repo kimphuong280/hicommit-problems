@@ -7,6 +7,6 @@ int main() {
 		s=s+i;
 		i++;
 	}
-	printf("\nTong=%d",s);
+	printf("%d",s);
   return 0;
 }
