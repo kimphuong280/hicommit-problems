@@ -6,27 +6,27 @@ int main() {
   {
     printf("A\n");
   }
-  else if(8.0<=dtb<=8.9)
+  else if(8.0<=dtb)
   {
     printf("B+\n");
   }
-  else if(7.0<=dtb<=7.9)
+  else if(7.0<=dtb)
   {
     printf("B\n");
   }
-  else if(6.5<=dtb<=6.9)
+  else if(6.5<=dtb)
   {
     printf("C+\n");
   }
-  else if(dtb<=6.4)
+  else if(dtb>=5.5)
   {
     printf("C\n");
   }
-   else if(dtb<=5.4)
+   else if(dtb>=5.0)
   {
     printf("D+\n");
   }
-   else if(dtb<=4.9)
+   else if(dtb>=4.0)
   {
     printf("D\n");
   }
