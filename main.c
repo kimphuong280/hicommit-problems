@@ -28,7 +28,7 @@ int main() {
   }
    else if(dtb<5.0)
   {
-    printf("D\n";
+    printf("D\n");
   }
    else if(dtb<4.0)
   {
