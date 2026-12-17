@@ -25,7 +25,7 @@ int main() {
         d==28;
       }
     }
-    printf("VALID")
+    printf("VALID");
   }
   return 0;
 }
