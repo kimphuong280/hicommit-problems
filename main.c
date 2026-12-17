@@ -4,35 +4,35 @@ int main() {
   fscanf(stdin,"%f",&dtb);
   if(9.0<=dtb)
   {
-    printf("A\n",dtb);
+    printf("A\n");
   }
   else if(dtb<9.0)
   {
-    printf("B+\n",dtb);
+    printf("B+\n");
   }
-  else if(dtb<=7.9)
+  else if(dtb<8.0)
   {
-    printf("B\n",dtb);
+    printf("B\n");
   }
-  else if(dtb<=6.9)
+  else if(dtb<7.0)
   {
-    printf("C+\n",dtb);
+    printf("C+\n");
   }
-  else if(dtb<=6.4)
+  else if(dtb<6.5)
   {
-    printf("C\n",dtb);
+    printf("C\n");
   }
-   else if(dtb<=5.4)
+   else if(dtb<5.5)
   {
-    printf("D+\n",dtb);
+    printf("D+\n");
   }
-   else if(dtb<=4.9)
+   else if(dtb<5.0)
   {
-    printf("D\n",dtb);
+    printf("D\n";
   }
    else if(dtb<4.0)
   {
-    printf("F\n",dtb);
+    printf("F\n");
   }
   return 0;
 }
