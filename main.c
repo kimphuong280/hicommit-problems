@@ -2,7 +2,7 @@
 int main() {
   int d,m,y;
   scanf("%d%d%d",&d,&m,&y);  
-  if (1<m || m>12 || y<=0 )
+  if (m<1 || m>12 || y<=0 )
   {
     printf("INVALID");
   }
@@ -22,7 +22,7 @@ int main() {
     }
     else 
     {
-      if(y%400==0 || y%400==0 && y%100!=0)
+      if(y%400==0 || (y%4==0 && y%100!=0))
       {
         if(d>=1 && d<=29)
         {printf("VALID");}
