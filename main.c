@@ -1,15 +1,15 @@
 #include <stdio.h>
 int main() {
-  float gpa, min;
+  double gpa, min;
   int abs;
-  scanf("%d%f%f",&abs, &min ,&gpa);
-  if (min<4.0)
-  {
-    printf("FAIL_SUBJECT");
-  }
-  else if(abs>3)
+  scanf("%lf %lf %d",&gpa, &min ,&abs);
+  if (abs>3)
   {
     printf("FAIL_ATTENDANCE");
+  }
+  else if(min<4.0)
+  {
+    printf("FAIL_SUBJECT");
   }
   else if(gpa >= 8.0 && min >= 7.0)
   {
